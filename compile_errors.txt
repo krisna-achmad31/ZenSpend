@@ -1,0 +1,15 @@
+﻿Analyzing zenspend_pro...                                       
+
+  error - Undefined class 'Uint8List' - lib\core\services\pdf_service.dart:15:14 - undefined_class
+  error - Undefined class 'Uint8List' - lib\core\services\pdf_service.dart:51:33 - undefined_class
+   info - 'groupValue' is deprecated and shouldn't be used. Use a RadioGroup ancestor to manage group value instead. This feature was deprecated after v3.32.0-0.0.pre - lib\presentation\screens\add_transaction_screen.dart:106:31 - deprecated_member_use
+   info - 'onChanged' is deprecated and shouldn't be used. Use RadioGroup to handle value change instead. This feature was deprecated after v3.32.0-0.0.pre - lib\presentation\screens\add_transaction_screen.dart:108:31 - deprecated_member_use
+   info - 'groupValue' is deprecated and shouldn't be used. Use a RadioGroup ancestor to manage group value instead. This feature was deprecated after v3.32.0-0.0.pre - lib\presentation\screens\add_transaction_screen.dart:115:31 - deprecated_member_use
+   info - 'onChanged' is deprecated and shouldn't be used. Use RadioGroup to handle value change instead. This feature was deprecated after v3.32.0-0.0.pre - lib\presentation\screens\add_transaction_screen.dart:117:31 - deprecated_member_use
+  error - Undefined class 'ByteData' - lib\presentation\screens\dashboard_screen.dart:35:21 - undefined_class
+   info - Type could be non-nullable - lib\presentation\screens\dashboard_screen.dart:35:30 - unnecessary_nullable_for_final_variable_declarations
+  error - Undefined class 'Uint8List' - lib\presentation\screens\dashboard_screen.dart:36:21 - undefined_class
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\presentation\screens\dashboard_screen.dart:131:42 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\presentation\screens\dashboard_screen.dart:266:42 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\presentation\screens\dashboard_screen.dart:267:41 - deprecated_member_use
+
